@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Slideshow - HamSitektur</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Slideshow Container */
+        #slideshow-container {
+            position: relative;
+            overflow: hidden;
+            height: 100vh;
+        }
+
+        /* Sections */
+        .section {
+            transition: opacity 0.6s ease;
+            width: 100%;
+            height: 100vh;
+            opacity: 0;
+            visibility: hidden;
+            position: absolute;
+            top: 0;
+            left: 0;
+            pointer-events: none;
+        }
+
+        .section.active {
+            opacity: 1;
+            visibility: visible;
+            position: relative;
+            pointer-events: auto;
+            z-index: 1;
+        }
+
+        /* Section Indicator */
+        .section-indicator {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            margin-bottom: 15px;
+        }
+
+        .indicator-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background-color: #9ca3af;
+            transition: all 0.3s ease;
+        }
+
+        .indicator-label {
+            font-size: 14px;
+            color: #9ca3af;
+            transition: all 0.3s ease;
+            white-space: nowrap;
+        }
+
+        .section-indicator.active .indicator-dot {
+            background-color: #2563eb;
+            width: 16px;
+            height: 16px;
+        }
+
+        .section-indicator.active .indicator-label {
+            color: #2563eb;
+            font-weight: 600;
+        }
+    </style>
+</head>
+<body class="overflow-hidden">
+    
+    <!-- Section Navigation Indicator -->
+    <div class="fixed left-8 top-1/2 -translate-y-1/2 z-40">
+        <div class="flex flex-col">
+            <div class="section-indicator active" data-section="0">
+                <div class="indicator-dot"></div>
+                <span class="indicator-label">Section 1</span>
+            </div>
+            <div class="section-indicator" data-section="1">
+                <div class="indicator-dot"></div>
+                <span class="indicator-label">Section 2</span>
+            </div>
+            <div class="section-indicator" data-section="2">
+                <div class="indicator-dot"></div>
+                <span class="indicator-label">Section 3</span>
+            </div>
+        </div>
+    </div>
+    
+    <!-- Main Slideshow Container -->
+    <div id="slideshow-container">
+        
+        <!-- Section 1 -->
+        <section class="section active flex items-center justify-center bg-blue-600">
+            <div class="text-center text-white">
+                <h1 class="text-6xl font-bold mb-4">Section 1</h1>
+                <p class="text-2xl">Auto slideshow every 5 seconds</p>
+                <p class="text-xl mt-4">Or click indicators / use keyboard / scroll</p>
+            </div>
+        </section>
+        
+        <!-- Section 2 -->
+        <section class="section flex items-center justify-center bg-green-600">
+            <div class="text-center text-white">
+                <h1 class="text-6xl font-bold mb-4">Section 2</h1>
+                <p class="text-2xl">Second section content</p>
+            </div>
+        </section>
+        
+        <!-- Section 3 -->
+        <section class="section flex items-center justify-center bg-purple-600">
+            <div class="text-center text-white">
+                <h1 class="text-6xl font-bold mb-4">Section 3</h1>
+                <p class="text-2xl">Third section content</p>
+            </div>
+        </section>
+        
+    </div>
+    
+    <script>
+        // Slideshow functionality
+        let currentSection = 0;
+        const sections = document.querySelectorAll('.section');
+        const indicators = document.querySelectorAll('.section-indicator');
+        let isScrolling = false;
+        let autoSlideTimer = null;
+        const AUTO_SLIDE_DELAY = 5000;
+
+        // Initialize
+        function init() {
+            showSection(0);
+            startAutoSlideshow();
+            
+            // Keyboard navigation
+            window.addEventListener('keydown', handleKeyboard);
+            
+            // Indicator click events
+            indicators.forEach((indicator, index) => {
+                indicator.addEventListener('click', () => {
+                    stopAutoSlideshow();
+                    goToSection(index);
+                    startAutoSlideshow();
+                });
+            });
+        }
+
+        // Auto slideshow
+        function startAutoSlideshow() {
+            stopAutoSlideshow();
+            autoSlideTimer = setInterval(() => {
+                if (currentSection < sections.length - 1) {
+                    nextSection();
+                } else {
+                    goToSection(0);
+                }
+            }, AUTO_SLIDE_DELAY);
+        }
+
+        function stopAutoSlideshow() {
+            if (autoSlideTimer) {
+                clearInterval(autoSlideTimer);
+                autoSlideTimer = null;
+            }
+        }
+
+        // Handle keyboard navigation
+        function handleKeyboard(e) {
+            if (isScrolling) return;
+            
+            stopAutoSlideshow();
+            
+            if (e.key === 'ArrowDown' || e.key === 'PageDown') {
+                e.preventDefault();
+                nextSection();
+            } else if (e.key === 'ArrowUp' || e.key === 'PageUp') {
+                e.preventDefault();
+                prevSection();
+            }
+            
+            setTimeout(() => startAutoSlideshow(), 1000);
+        }
+
+        // Next section
+        function nextSection() {
+            if (currentSection < sections.length - 1) {
+                goToSection(currentSection + 1);
+            }
+        }
+
+        // Previous section
+        function prevSection() {
+            if (currentSection > 0) {
+                goToSection(currentSection - 1);
+            }
+        }
+
+        // Go to specific section
+        function goToSection(index) {
+            if (index === currentSection || isScrolling) return;
+            
+            isScrolling = true;
+            currentSection = index;
+            showSection(index);
+            
+            setTimeout(() => {
+                isScrolling = false;
+            }, 800);
+        }
+
+        // Show section
+        function showSection(index) {
+            sections.forEach((section, i) => {
+                if (i === index) {
+                    section.style.visibility = 'visible';
+                    section.style.opacity = '0';
+                    section.classList.add('active');
+                    
+                    section.offsetHeight;
+                    
+                    setTimeout(() => {
+                        section.style.opacity = '1';
+                    }, 10);
+                } else {
+                    section.style.opacity = '0';
+                    setTimeout(() => {
+                        section.classList.remove('active');
+                        section.style.visibility = 'hidden';
+                    }, 600);
+                }
+            });
+            
+            indicators.forEach((indicator, i) => {
+                if (i === index) {
+                    indicator.classList.add('active');
+                } else {
+                    indicator.classList.remove('active');
+                }
+            });
+        }
+
+        // Initialize
+        init();
+    </script>
+</body>
+</html>

@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Tentang HamSitektur - Firma Arsitektur dengan 15 tahun pengalaman dalam desain residensial dan komersial">
+    <title>Tentang Kami - HamSitektur</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="font-sans bg-white">
+    
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-sm">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <div class="logo">
+                    <a href="index.html" class="text-2xl md:text-3xl font-bold text-gray-900 font-serif">HamSitektur</a>
+                </div>
+                
+                <ul class="hidden md:flex items-center space-x-8">
+                    <li><a href="index.html" class="nav-link">Beranda</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+                    <li><a href="tentang.html" class="nav-link active">Tentang</a></li>
+                    <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+                </ul>
+                
+                <button id="mobile-menu-btn" class="md:hidden text-gray-900 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+            
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-4">
+                <ul class="flex flex-col space-y-4">
+                    <li><a href="index.html" class="nav-link">Beranda</a></li>
+                    <li><a href="portfolio.html" class="nav-link">Portfolio</a></li>
+                    <li><a href="layanan.html" class="nav-link">Layanan</a></li>
+                    <li><a href="tentang.html" class="nav-link active">Tentang</a></li>
+                    <li><a href="kontak.html" class="nav-link">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="pt-32 pb-16 bg-gradient-to-br from-gray-800 to-gray-600 text-white">
+        <div class="container mx-auto px-6">
+            <h1 class="text-4xl md:text-6xl font-bold mb-6 font-serif text-center">Tentang HamSitektur</h1>
+            <p class="text-xl text-center max-w-3xl mx-auto text-gray-200">
+                Membangun masa depan dengan desain yang berkelanjutan dan inspiratif
+            </p>
+        </div>
+    </section>
+    
+    <!-- Story Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <img src="images/about-story.jpg" alt="HamSitektur Story" class="w-full h-96 object-cover rounded-lg shadow-2xl">
+                </div>
+                <div>
+                    <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900 font-serif">
+                        Kisah Kami
+                    </h2>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Didirikan pada tahun 2010, HamSitektur lahir dari visi untuk menciptakan arsitektur yang tidak hanya indah secara visual, tetapi juga berkelanjutan dan fungsional. Kami percaya bahwa setiap bangunan memiliki cerita unik yang harus diceritakan melalui desain.
+                    </p>
+                    <p class="text-lg text-gray-600 mb-4 leading-relaxed">
+                        Dengan tim arsitek berpengalaman dan bersertifikat internasional, kami telah menyelesaikan lebih dari 150 proyek di seluruh Indonesia, dari rumah tinggal mewah hingga gedung komersial bertingkat.
+                    </p>
+                    <p class="text-lg text-gray-600 leading-relaxed">
+                        Komitmen kami adalah menghadirkan solusi arsitektur yang inovatif, mengikuti standar internasional, dan selalu menempatkan kepuasan klien sebagai prioritas utama.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Values Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-gray-900 font-serif">
+                Nilai-Nilai Kami
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Inovasi</h3>
+                    <p class="text-gray-600">
+                        Kami terus mengeksplorasi teknologi dan metode desain terbaru untuk menciptakan solusi arsitektur yang segar dan relevan.
+                    </p>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3.055 11H5a2 2 0 012 2v1a2 2 0 002 2 2 2 0 012 2v2.945M8 3.935V5.5A2.5 2.5 0 0010.5 8h.5a2 2 0 012 2 2 2 0 104 0 2 2 0 012-2h1.064M15 20.488V18a2 2 0 012-2h3.064M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Keberlanjutan</h3>
+                    <p class="text-gray-600">
+                        Setiap desain kami mempertimbangkan dampak lingkungan dengan menggunakan material ramah lingkungan dan efisiensi energi.
+                    </p>
+                </div>
+                
+                <div class="text-center p-8 bg-white rounded-lg shadow-lg">
+                    <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 4.354a4 4 0 110 5.292M15 21H3v-1a6 6 0 0112 0v1zm0 0h6v-1a6 6 0 00-9-5.197M13 7a4 4 0 11-8 0 4 4 0 018 0z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-2xl font-bold mb-4 text-gray-900">Kolaborasi</h3>
+                    <p class="text-gray-600">
+                        Kami bekerja erat dengan klien, kontraktor, dan konsultan untuk memastikan setiap proyek berjalan lancar dan sukses.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Stats Section -->
+    <section class="py-20 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 text-center">
+                <div>
+                    <div class="text-5xl font-bold mb-2">15+</div>
+                    <div class="text-xl text-blue-100">Tahun Pengalaman</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">150+</div>
+                    <div class="text-xl text-blue-100">Proyek Selesai</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">98%</div>
+                    <div class="text-xl text-blue-100">Kepuasan Klien</div>
+                </div>
+                <div>
+                    <div class="text-5xl font-bold mb-2">20+</div>
+                    <div class="text-xl text-blue-100">Penghargaan</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Team Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-4 text-center text-gray-900 font-serif">
+                Tim Kami
+            </h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">
+                Bertemu dengan para profesional berpengalaman di balik setiap desain kami
+            </p>
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center group">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="images/team1.jpg" alt="Principal Architect" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-blue-600/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-4">
+                                <p class="text-sm">Arsitek berlisensi IAI dengan 20+ tahun pengalaman dalam desain residensial dan komersial premium</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Arif Budiman, IAI</h3>
+                    <p class="text-gray-600">Principal Architect</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="images/team2.jpg" alt="Senior Architect" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-blue-600/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-4">
+                                <p class="text-sm">Spesialis dalam sustainable design dan green building certification</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Sarah Wijaya, IAI</h3>
+                    <p class="text-gray-600">Senior Architect</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="images/team3.jpg" alt="Design Director" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-blue-600/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-4">
+                                <p class="text-sm">Ahli dalam desain interior dan spatial planning dengan portofolio internasional</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Michael Tan</h3>
+                    <p class="text-gray-600">Design Director</p>
+                </div>
+                
+                <div class="text-center group">
+                    <div class="relative overflow-hidden rounded-lg mb-4">
+                        <img src="images/team4.jpg" alt="Project Manager" class="w-full h-80 object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div class="absolute inset-0 bg-blue-600/80 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                            <div class="text-white text-center p-4">
+                                <p class="text-sm">Berpengalaman mengelola proyek komersial dan residensial skala besar</p>
+                            </div>
+                        </div>
+                    </div>
+                    <h3 class="text-xl font-bold text-gray-900">Diana Kusuma</h3>
+                    <p class="text-gray-600">Project Manager</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Awards Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold mb-12 text-center text-gray-900 font-serif">
+                Penghargaan & Sertifikasi
+            </h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-yellow-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M2 6a2 2 0 012-2h6a2 2 0 012 2v8a2 2 0 01-2 2H4a2 2 0 01-2-2V6zM14.553 7.106A1 1 0 0014 8v4a1 1 0 00.553.894l2 1A1 1 0 0018 13V7a1 1 0 00-1.447-.894l-2 1z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">IAI Design Award 2023</h3>
+                    <p class="text-gray-600">Best Residential Design</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">Green Building Certified</h3>
+                    <p class="text-gray-600">LEED & GREENSHIP Accredited</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-lg text-center">
+                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <svg class="w-10 h-10 text-white" fill="currentColor" viewBox="0 0 20 20">
+                            <path fill-rule="evenodd" d="M6 2a2 2 0 00-2 2v12a2 2 0 002 2h8a2 2 0 002-2V7.414A2 2 0 0015.414 6L12 2.586A2 2 0 0010.586 2H6zm5 6a1 1 0 10-2 0v3.586l-1.293-1.293a1 1 0 10-1.414 1.414l3 3a1 1 0 001.414 0l3-3a1 1 0 00-1.414-1.414L11 11.586V8z" clip-rule="evenodd"/>
+                        </svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">ISO 9001:2015</h3>
+                    <p class="text-gray-600">Quality Management System</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- CTA Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-6 text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6 text-gray-900 font-serif">
+                Mari Bekerja Bersama
+            </h2>
+            <p class="text-xl text-gray-600 mb-8 max-w-2xl mx-auto">
+                Hubungi kami untuk konsultasi gratis dan mari wujudkan impian arsitektur Anda
+            </p>
+            <a href="kontak.html" class="btn-primary">Hubungi Kami</a>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-2xl font-bold mb-4 font-serif">HamSitektur</h3>
+                    <p class="text-gray-400">Menciptakan ruang yang menginspirasi dengan desain arsitektur modern dan berkelanjutan.</p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Navigasi</h4>
+                    <ul class="space-y-2">
+                        <li><a href="index.html" class="text-gray-400 hover:text-white">Beranda</a></li>
+                        <li><a href="portfolio.html" class="text-gray-400 hover:text-white">Portfolio</a></li>
+                        <li><a href="layanan.html" class="text-gray-400 hover:text-white">Layanan</a></li>
+                        <li><a href="tentang.html" class="text-gray-400 hover:text-white">Tentang</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Kontak</h4>
+                    <ul class="space-y-2 text-gray-400">
+                        <li>+62 812 3456 7890</li>
+                        <li>info@hamsitektur.com</li>
+                        <li>Jakarta, Indonesia</li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-4">Ikuti Kami</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <span class="text-xl">f</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <span class="text-xl">in</span>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-blue-600 transition-colors">
+                            <span class="text-xl">ig</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-6 text-center text-gray-400">
+                <p>&copy; 2025 HamSitektur. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script>
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+</body>
+</html>
